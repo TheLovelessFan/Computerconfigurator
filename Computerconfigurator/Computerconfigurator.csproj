@@ -1,0 +1,54 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Daten\cases_detailed.csv" />
+    <None Remove="Daten\cpus_detailed.csv" />
+    <None Remove="Daten\cpu_coolers_detailed.csv" />
+    <None Remove="Daten\gpus_detailed.csv" />
+    <None Remove="Daten\memory_detailed.csv" />
+    <None Remove="Daten\motherboards_detailed.csv" />
+    <None Remove="Daten\power_supplies_detailed.csv" />
+    <None Remove="Daten\storage_detailed.csv" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Daten\cases_detailed.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Daten\cpus_detailed.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Daten\cpu_coolers_detailed.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Daten\gpus_detailed.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Daten\memory_detailed.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Daten\motherboards_detailed.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Daten\power_supplies_detailed.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Daten\storage_detailed.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="HelfersHelfer">
+      <HintPath>..\..\HelfersHelfer\HelfersHelfer\bin\Debug\net8.0\HelfersHelfer.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
